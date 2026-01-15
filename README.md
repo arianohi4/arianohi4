@@ -119,7 +119,7 @@ My personal portfolio showcasing:
 ## 📫 Contact Me
 
 * 📧 Email: **[arianohi4@gmail.com](mailto:arianohi4@gmail.com)**
-* 🌐 Portfolio: *(Coming soon / In progress)*
+* 🌐 Portfolio: *https://arianohi.site*
 * 📍 Location: Bangladesh
 
 ---
